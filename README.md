@@ -1,5 +1,7 @@
 # Semiconductor_Packaging
 
+> **Scope:** Workshop notes and ANSYS simulation screenshots; original ANSYS project files are not included and the simulations have not been independently rerun.
+
 A documentation of my learnings and hands-on projects from the **workshop on Packaging Fundamentals of Design and Technology** organized by **VSD-IAT**. This repository includes notes, lab exercises, and simulation outputs using ANSYS tools.
 
 ---
